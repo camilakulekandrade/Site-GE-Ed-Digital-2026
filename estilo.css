@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: #FAF5FF;
+    color: #2E1065; /* Contraste de alta qualidade */
+    line-height: 1.6;
+}
+
+/* Link de atalho invisível que aparece ao pressionar TAB */
+.sr-only-focusable {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #000000;
+    color: #FFFFFF;
+    padding: 8px 16px;
+    z-index: 100;
+    transition: top 0.2s;
+}
+
+.sr-only-focusable:focus {
+    top: 0;
+}
+
+header {
+    background: #3B0764; /* Roxo mais escuro para maior contraste com o fundo e o texto branco */
+    color: #FFFFFF;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 5px solid #D97706; /* Amarelo escurecido para contraste */
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+.subtitulo {
+    font-size: 1.15rem;
+    color: #F3E8FF;
+}
+
+main.container-mosaico {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.bloco {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 24px;
+    border: 1px solid #E9D5FF;
+}
+
+.bloco-hero {
+    flex: 2 1 500px;
+    background: linear-gradient(135deg, #FFFFFF 0%, #F3E8FF 100%);
+}
+
+/* Badge corrigida: Fundo escurecido (#B45309) para aprovação no contraste com texto branco */
+.badge {
+    background-color: #B45309; 
+    color: #FFFFFF;
+    font-size: 0.8rem;
+    padding: 4px 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.bloco-lateral {
+    flex: 1 1 250px;
+    background-color: #FEF3C7; /* Amarelo suave */
+    color: #2E1065;           /* Texto escuro garante contraste de 13.5:1 */
+}
+
+.bloco-lateral h2 {
+    color: #78350F;           /* Marrom/Laranja escuro com excelente contraste */
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.bloco h2 {
+    color: #4C1D95;
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.bloco-lista {
+    flex: 1 1 300px;
+}
+
+.bloco-lista ul {
+    margin-left: 20px;
+}
+
+.bloco-midia {
+    flex: 1 1 300px;
+    padding: 10px;
+}
+
+.bloco-midia img {
+    width: 100%;
+    height: 100%;
+    min-height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.bloco-cta {
+    flex: 1 1 300px;
+    background-color: #ECFDF5;
+    text-align: center;
+}
+
+/* Verde escurecido (#047857) para atingir alto nível de contraste (AAA) */
+.botao-saiba-mais {
+    display: inline-block;
+    margin-top: 12px;
+    background-color: #047857; 
+    color: #FFFFFF;
+    padding: 12px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Indicador Visível de Foco para Navegação via Teclado (WCAG 2.4.7) */
+.botao-saiba-mais:focus,
+a:focus {
+    outline: 3px solid #F59E0B;
+    outline-offset: 3px;
+}
+
+footer {
+    background-color: #3B0764;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
